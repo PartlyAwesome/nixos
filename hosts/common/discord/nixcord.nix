@@ -21,14 +21,17 @@
           removeClanTag = false;
         };
         atSomeone.enable = true;
+        betterBackreading.enable = true;
         betterBlockedUsers.enable = true;
-        moreQuickReactions = {
+        betterForwards = {
           enable = true;
-          rows = 3.0;
-          columns = 6.0;
-          compactMode = true;
+          selfForward = true;
         };
+        betterMutualServers.enable = true;
+        betterSearch.enable = true;
+        betterSessions.enable = true;
         betterSettings.enable = true;
+        betterYouTubeEmbeds.enable = true;
         callTimer = {
           enable = true;
           allCallTimers = true;
@@ -38,25 +41,28 @@
         };
         characterCounter.enable = true;
         clearUrls.enable = true;
-        copyStickerLinks.enable = true;
         crashHandler.enable = true;
         customIdle = {
           enable = true;
           idleTimeout = 0.0;
         };
+        commandPalette.enable = true;
         dearrow = {
           enable = true;
           replaceElements = 1;
         };
         disableCallIdle.enable = true;
         dontRoundMyTimestamps.enable = true;
-        expressionCloner.enable = true;
+        expressionManager.enable = true;
         fakeNitro.enable = true;
-        # favoriteGifSearch.enable = true;
-        fixYoutubeEmbeds.enable = true;
+        favoriteAnything = {
+          enable = true;
+          localThumbnails = true;
+        };
         friendshipRanks.enable = true;
         fullVcpfp.enable = true;
         gifPaste.enable = true;
+        gifProviderSwitcher.enable = true;
         gitHubRepos.enable = true;
         greetStickerPicker = {
           enable = true;
@@ -70,8 +76,14 @@
         memberCount.enable = true;
         mentionAvatars.enable = true;
         mutualGroupDms.enable = true;
-        neverPausePreviews.enable = true;
         messageColors.enable = true;
+        moreQuickReactions = {
+          enable = true;
+          rows = 3.0;
+          columns = 6.0;
+          compactMode = true;
+        };
+        neverPausePreviews.enable = true;
         noF1.enable = true;
         noNitroUpsell.enable = true;
         noProfileThemes.enable = true;
@@ -89,10 +101,6 @@
         secretRingToneEnabler = {
           enable = true;
           onlySnow = true;
-        };
-        betterForwards = {
-          enable = true;
-          selfForward = true;
         };
         sendTimestamps.enable = true;
         showHiddenChannels.enable = true;
@@ -113,7 +121,7 @@
           enable = true;
           twentyFourHourFormat = true;
         };
-        translate.enable = true;
+        translatePlus.enable = true;
         typingIndicator = {
           enable = true;
           includeIgnoredUsers = true;
@@ -121,6 +129,10 @@
         };
         toneIndicators.enable = true;
         unlockedAvatarZoom.enable = true;
+        unitConverter = {
+          enable = true;
+          myUnits = "metric";
+        };
         userMessagesPronouns.enable = true;
         userVoiceShow.enable = true;
         voiceDownload.enable = true;
@@ -131,18 +143,25 @@
           format = "png";
           imgSize = "4096";
         };
+        voiceChannelLog.enable = true;
         voiceMessages = {
           enable = true;
           echoCancellation = false;
           noiseSuppression = false;
         };
+        voiceMessagesInBackground.enable = true;
+        voiceStats.enable = true;
         volumeBooster = {
           enable = true;
           multiplier = 3.0;
         };
+        waitForSlot = {
+          enable = true;
+          autoJoin = true;
+        };
         webScreenShareFixes.enable = true;
         whoReacted.enable = true;
-        youtubeAdblock.enable = true;
+        whosWatching.enable = true;
       };
     };
   };
