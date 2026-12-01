@@ -1,7 +1,7 @@
 {nixpkgs, ...} @ inputs: let
   inherit (nixpkgs) lib;
   inherit (builtins) attrNames readDir;
-  inherit (lib) nixosSystem flatten genAttrs;
+  inherit (lib) nixosSystem genAttrs;
   inherit (inputs.self.utils) recursivelyImport;
   inherit (inputs.self) aspects;
   hosts = attrNames (readDir ./sys);
@@ -11,7 +11,7 @@
       specialArgs = {
         inherit inputs;
       };
-      modules = flatten modules;
+      inherit modules;
     };
   userModule = ./users/${user}.nix;
   homeModule = import ./homeModule.nix user;
@@ -19,15 +19,16 @@
 in
   genAttrs hosts (
     host:
-      setupHost
-      [
-        ./options.nix
-        {
-          networking.hostName = host;
-        }
-        ./sys/${host}
-        homeModule
-        userModule
-        (recursivelyImport (hostAspects host))
-      ]
+      setupHost (
+        [
+          ./options.nix
+          {
+            networking.hostName = host;
+          }
+          ./sys/${host}
+          homeModule
+          userModule
+        ]
+        ++ (recursivelyImport (hostAspects host))
+      )
   )
