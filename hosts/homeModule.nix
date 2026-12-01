@@ -1,7 +1,4 @@
-{
-  user,
-  modules,
-}: {
+user: {
   lib,
   inputs,
   ...
@@ -20,8 +17,10 @@
     useUserPackages = true;
     backupFileExtension = "bkp";
     users.${user}.imports = lib.flatten [
-      ./common/home
-      modules
+      {
+        programs.home-manager.enable = true;
+        home.stateVersion = "25.05";
+      }
     ];
   };
 }

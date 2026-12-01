@@ -1,5 +1,5 @@
 {pkgs, ...}: {
-  home.packages = with pkgs; [
+  home-pkgs = with pkgs; [
     unrar
   ];
 }

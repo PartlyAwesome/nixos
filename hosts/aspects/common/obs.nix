@@ -21,12 +21,12 @@ in {
       distroav
       droidcam-obs
       obs-3d-effect
-      obs-advanced-masks
+      # obs-advanced-masks
       obs-aitum-multistream
       obs-backgroundremoval
       obs-browser-transition
       obs-command-source
-      obs-composite-blur
+      # obs-composite-blur
       obs-dir-watch-media
       (obs-dvd-screensaver.overrideAttrs (old: {
         env.NIX_CFLAGS_COMPILE = "-Wno-error=deprecated-declarations";
@@ -42,26 +42,26 @@ in {
       }))
       obs-multi-rtmp
       obs-mute-filter
-      obs-noise
+      # obs-noise
       obs-pipewire-audio-capture
       obs-plugin-countdown
       obs-recursion-effect
       (obs-replay-source.overrideAttrs (old: {
         env.NIX_CFLAGS_COMPILE = "-Wno-error=deprecated-declarations";
       }))
-      obs-retro-effects
+      # obs-retro-effects
       obs-rgb-levels
       obs-scale-to-sound
       obs-scene-as-transition
-      (obs-shaderfilter.overrideAttrs (old: {
-        env.NIX_CFLAGS_COMPILE = "-Wno-error=deprecated-declarations";
-      }))
+      # (obs-shaderfilter.overrideAttrs (old: {
+      #   env.NIX_CFLAGS_COMPILE = "-Wno-error=deprecated-declarations";
+      # }))
       obs-source-clone
       obs-source-record
       (obs-source-switcher.overrideAttrs (old: {
         env.NIX_CFLAGS_COMPILE = "-Wno-error=deprecated-declarations";
       }))
-      obs-stroke-glow-shadow
+      # obs-stroke-glow-shadow
       obs-teleport
       obs-text-pthread
       obs-transition-table

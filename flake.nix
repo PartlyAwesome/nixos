@@ -61,9 +61,14 @@
     cade.inputs.nixpkgs.follows = "nixpkgs";
   };
 
-  outputs = {nixpkgs, ...} @ inputs: {
+  outputs = {
+    self,
+    nixpkgs,
+    ...
+  } @ inputs: {
     nixosConfigurations = import ./hosts inputs;
     keys = import ./hosts/keys;
     utils = import ./hosts/utils.nix nixpkgs.lib;
+    aspects = import ./hosts/aspects self.utils;
   };
 }

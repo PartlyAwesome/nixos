@@ -1,6 +1,7 @@
 {config, ...}: {
   imports = [
     ./hardware-configuration.nix
+    ./keymap-asus.nix
   ];
 
   boot.initrd.availableKernelModules = [
