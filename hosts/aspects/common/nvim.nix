@@ -198,7 +198,7 @@ in {
       #   enable = true;
       #   flutter-tools.enable = true;
       # };
-      docker.enable = true;
+      # docker.enable = true;
       elixir = {
         enable = true;
         elixir-tools.enable = true;
