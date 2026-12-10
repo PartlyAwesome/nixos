@@ -70,5 +70,6 @@
     keys = import ./hosts/keys;
     utils = import ./hosts/utils.nix nixpkgs.lib;
     aspects = import ./hosts/aspects self.utils;
+    overlays = import ./hosts/overlays.nix inputs nixpkgs.lib;
   };
 }

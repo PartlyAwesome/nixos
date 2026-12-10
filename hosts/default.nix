@@ -28,6 +28,9 @@ in
           ./sys/${host}
           homeModule
           userModule
+          {
+            nixpkgs.overlays = [inputs.self.overlays.input-pkgs];
+          }
         ]
         ++ (recursivelyImport (hostAspects host))
       )
