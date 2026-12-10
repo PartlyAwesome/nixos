@@ -1,3 +1,3 @@
-{inputs, ...}: {
-  home-pkgs = [inputs.sunbird.packages.sunbird];
+{pkgs, ...}: {
+  home-pkgs = [pkgs.inputs.sunbird.default];
 }

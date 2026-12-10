@@ -59,6 +59,9 @@
 
     cade.url = "github:manic-systems/cade";
     cade.inputs.nixpkgs.follows = "nixpkgs";
+
+    sunbird.url = "git+https://tangled.org/yarncat.moe/sunbird-flake";
+    sunbird.inputs.nixpkgs.follows = "nixpkgs";
   };
 
   outputs = {
